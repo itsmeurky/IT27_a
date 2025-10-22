@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lovely Joy - About Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About Me</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About Me</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <img src="https://i.postimg.cc/13bSD1Vz/484322580-668651165621369-45437368051639805-n.jpg" alt="Lovely Joy">
+    <h2>Hello There!</h2>
+    <p>I'm <strong>Michaella Renojo</strong>, 19 years old. I love cooking, reading books and colecting fictional books.</p>
+    <button onclick="showFact()">Reveal Fun Fact</button>
+    <p id="funFact"></p>
+  </section>
+
+  <script>
+    function showFact() {
+      document.getElementById('funFact').textContent = "Fun Fact: I enjoy watching K-drama all night!";
+    }
+  </script>
+</body>
+</html>
